@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <script difer src="./app.js"></script>
+</head>
+
+<body>
+    <div class="conatiner">
+        <div class="main">
+
+            <div class="center">
+                <p class="Buget1">Budget</p>
+                <input type="number" name="" id="input1" class="text" placeholder="Enter Total Amount">
+                <br><br>
+                <button onclick='setBudget();' class="button1">Set Budget</button>
+            </div>
+
+            <div class="center1">
+                <p class="Buget1">Expenses</p>
+                <input type="text" name="" id="top" class="text" placeholder="Enter Title of Product">
+                <br><br> <input type="number" name="" id="cop" class="text" placeholder="Enter cost of Product"><br><br>
+                <button onclick='checkAmount();' class="button2">Check Amount</button>
+            </div>
+        </div>
+        <section class="section1">
+            <div class="totalbudget">
+                <h3>Total budget</h3>
+                <h4 id="tbudget">0</h4>
+            </div>
+            <div class="Expenses">
+                <h3>Expenses</h3>
+                <h4 id="Expense">0</h4>
+            </div>
+            <div class="Balance">
+                <h3>Balance</h3>
+                <h4 id="balance">0</h4>
+            </div>
+
+        </section>
+        <table class="Elist" id="Elist">
+            <thead>
+                <tr>
+                    <th colspan="3">
+                        <h1>Expenses List</h1>
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+            
+
+            </tbody>
+
+
+        </table>
+       
+        
+        
+
+          
+</body>
+
+</html>
